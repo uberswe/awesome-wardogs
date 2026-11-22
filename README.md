@@ -182,7 +182,6 @@ Community server hosting is whitelist only. BULKHEAD announced on 7 September 20
 
 - [Survival Servers](https://www.survivalservers.com/services/game_servers/wardogs/) - Has applied for approval.
 - [Game Host Bros](https://www.gamehostbros.com/wardogs-server-hosting) - Marketing page, approval pending.
-- [wardogsservers.com](https://wardogsservers.com/) - Marketing page, approval pending. Not the same site as wardogservers.com.
 
 ### Server lists
 
