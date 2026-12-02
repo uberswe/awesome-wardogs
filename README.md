@@ -95,7 +95,6 @@ There is no dedicated WARDOGS YouTube channel. Trailers and developer videos are
 
 - [Wardogs Zone loadouts](https://wardogs.zone/loadouts) - Loadout planner and builder.
 - [WARDOGS Hub planner](https://wardogshub.gg/loadouts/planner/) - Models weight and movement penalties.
-- [The Kennel loadout builder](https://kennel.gg/guides/loadout-builder/) - Uses beta vendor data and produces shareable link codes.
 - [WARDOGS Armory & Loadouts](https://play.google.com/store/apps/details?id=ee.mangous.wardogsarmory) - Android app with a loadout builder, armory, weapon comparison, and deployment planner.
 
 ### Damage and ballistics
