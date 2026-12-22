@@ -107,7 +107,6 @@ There is no dedicated WARDOGS YouTube channel. Trailers and developer videos are
 - [MetaForge server status](https://metaforge.app/wardogs/server-status) - Live status.
 - [WARDOGS Hub servers](https://wardogshub.gg/servers/) - Community servers by region.
 - [Wardog Servers](https://wardogservers.com/) - Independent server list by region with a hosting explainer.
-- [Wardogs HQ server browser](https://wardogshq.co/servers) - Fan platform with Discord and Steam login, a server browser, and an armory. This is a different site from wardogshq.gg.
 
 ### Server administration
 
