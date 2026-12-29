@@ -118,6 +118,10 @@ There is no dedicated WARDOGS YouTube channel. Trailers and developer videos are
 
 - [wardogs-profit-tracker](https://github.com/Adazan21/wardogs-profit-tracker) - Windows tool that plots cash and earnings per minute during a match. It reads the profit and loss value the game publishes through Steam Rich Presence rather than reading the screen or game memory.
 
+### Utilities
+
+- [WARDOGS-Revive](https://github.com/InSp3ct0or/WARDOGS-Revive) - Open source Windows 10 and 11 utility that watches the game window in the background via Windows Graphics Capture (WGC) and brings WARDOGS back to the foreground or alerts you when a teammate starts reviving you. MIT licensed, built in Rust with GitHub Actions releases, and does not read game memory or send input to the game.
+
 ## Wikis and databases
 
 - [WARDOGS Wiki on Fandom](https://wardogs.fandom.com/wiki/WARDOGS_Wiki) - Community encyclopedia covering mechanics, factions, and Control Zone and Hot Zone rules. Small, around a dozen pages.
